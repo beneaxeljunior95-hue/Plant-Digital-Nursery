@@ -138,38 +138,3 @@ p{
 
 /*------------------------------------------------------------------------*/
 
-/* Configuration de chaque lettre */
-.bouton-navi span {
-  display: inline-block;
-  animation: apparitionRessort 500ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
-}
-
-/* Mouvement avec effet ressort */
-@keyframes apparitionRessort {
-  0% {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Délai de 10ms entre chaque lettre */
-.bouton-navi span:nth-child(1) { animation-delay: 0ms; }
-.bouton-navi span:nth-child(2) { animation-delay: 10ms; }
-.bouton-navi span:nth-child(3) { animation-delay: 20ms; }
-.bouton-navi span:nth-child(4) { animation-delay: 30ms; }
-.bouton-navi span:nth-child(5) { animation-delay: 40ms; }
-.bouton-navi span:nth-child(6) { animation-delay: 50ms; }
-.bouton-navi span:nth-child(7) { animation-delay: 60ms; }
-.bouton-navi span:nth-child(8) { animation-delay: 70ms; }
-
-.bouton-navi span {
-  display: inline-block;
-}
-
-.bouton-navi:hover span {
-  animation: apparitionRessort 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
-}
