@@ -1,15 +1,14 @@
 *{
-   
+    margin:0;
+   padding:0;
     box-sizing :border-box;
 }
 
-/*css accueil*/
+/*partie accueil*/
 
 .fond1{
-   margin: 0;
    font-family : 'Inter', arial, sans-serif;
    background-color: #82B793;
-   min-height: 120vh;
 }
 
 /*le logo*/
@@ -24,19 +23,15 @@
 .navigations ul{
     list-style:none;
     display:flex;
-    gap :50px;
+    gap :94px;
     flex-wrap: wrap;
-    align-items: center;
-   justify-content: center; 
-   
 }
 
 /*le bouton de navigation du bas*/
 .navigation {
 display:flex;
-padding: 20px 40px;
-display :flex;
-align-items: center;
+margin-top:70px;
+margin-bottom:40px;
 justify-content: center;
 }
 
@@ -46,9 +41,11 @@ a{
     text-decoration: none;
 }
 
-/*mouvement des bulles de navigations*/
-a:hover{
-    padding: 1em;
+
+/*mouvement des bulles de navigations avec la souris*/
+
+.bouton-nav:hover{
+    transform: scale(1.2);
 }
 
 
@@ -56,20 +53,27 @@ a:hover{
 
 .imageaccueil{
    height: 335px;
-   width:1485px;
-   border-radius: 40px;
-   margin : 12px;
-   padding :10px;
+   width:1480px;
+   object-fit:cover;
+   border-radius: 56px;
+   margin-top: 22px;
+   margin-bottom:20px;
+   margin-left: 15px;
+  
+
  }
  
 .titre-accueil{
     font-family : Inter, arial, 'sans-serif';
-     padding: 10px 30px;
+    margin-top: 18px;
+    margin-bottom:30px;
+    text-align:center;
 }
 
 /*paragraphe*/
 p{
-    padding: 0 30px;
+    font-family : 'Inter', arial, sans-serif;
+    margin-left: 49px;
     line-height: 1.5;
      
 }
@@ -80,19 +84,19 @@ p{
     display :flex;
     align-items: center;
    justify-content: space-between;
-   flex-wrap: wrap;
-   gap:15px;
    padding: 20px 40px;
 
 }
 
 .bouton-nav{
+    display: inline-block;
     background-color:#F5F5F5;
     color:#000000;
     border-radius: 30px;
     font-size : 22px;
-    transition: background-color 0.2s;
-   padding: 10px 17px;
+    transition: transform 0.2s ease;
+    padding: 10px 17px;
+     
     
      }
 
@@ -108,9 +112,13 @@ p{
 .bouton-nav:hover{
     background-color:#c6f9cc
 }
+
 .bouton-navi:hover{
     background-color:#c6f9cc
+
 }
+
+
 .actif{
      background-color:#06DC58
 }
@@ -118,23 +126,373 @@ p{
 .actif:hover{
      background-color:#06DC58
 }
+
+
 /*pieds de page*/
 
 .pieds{
     color:#F5F5F5;
-    display: flex;
-    justify-content: center;
+    text-align:center;
 }
     footer{
         background-color:#000000;
-        padding: 1px;
-        position:fixed;
-        bottom: 0;
-        left:0;
-        width: 100%;
-
+        padding: 20px;
+        
     }
 
-/*------------------------------------------------------------------------*/
+/*---------------------partie MEnu---------------------------------------------------*/
+
+.fond2{
+   margin: 0;
+   font-family : 'Inter', arial, sans-serif;
+   background-color: #DDDDDD;
+   min-height: 120vh;
+}
+
+  .texte{
+    font-family : Inter, arial, 'sans-serif';
+    margin-top: 50px;
+    margin-bottom:50px;
+    text-align:center;
+    
+}
+
+.carte{
+    height: 245px;
+   width:270px;
+   object-fit:cover;
+   border-radius: 38px;
+   transition: transform 0.2s;
+
+}
+.carte:hover{
+    transform: scale(1.1);
+ }
 
 
+.image-menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-items: center;
+    gap:60px;
+    margin :0 auto;
+    padding: 0 126px ;
+    max-width: 1250PX;
+
+}
+
+
+
+ 
+/*partie bouton retour*/
+
+.zone-retour{
+   padding: 30px 40px;
+     }
+
+.bouton-retour{
+    display : inline-block;
+    color:#000000;
+    background-color: #F5F5F5;
+    font-weight:700;
+    padding: 14px 15px;
+    border-radius:30px;
+    transition : background-color 0.2s;
+}
+.bouton-retour:hover{
+    background-color:#06DC58
+}
+
+/*partie bouton suivant*/
+
+.zone-suivant{
+   padding: 30px 40px;
+     }
+
+.bouton-suivant{
+    display : inline-block;
+    color:#000000;
+    background-color: #F5F5F5;
+    font-weight:700;
+    padding: 14px 15px;
+    border-radius:30px;
+    transition : background-color 0.2s;
+}
+.bouton-suivant:hover{
+    background-color:#06DC58
+}
+
+
+.zone{
+display:flex;
+    gap :1000px;
+}
+
+/*Partie choix et amenagement du site*/
+
+
+/*Partie choix et amenagement du site: le grand titre*/
+.titre-choix{
+     font-family : Inter, arial, 'sans-serif';
+     text-align: center;
+     margin-top: 30px; 
+     margin-bottom:17px 
+}
+
+/*Partie choix et amenagement du site: les images*/
+.site{
+    height: 335px;
+   width:1480px;
+   object-fit:cover;
+   text-align:center;
+   margin-top:07px;
+   margin-bottom:10px;
+   margin-left:14px
+}
+
+
+/*Partie choix et amenagement du site: le paragraphe*/
+
+.paragraphe{
+     height: 160px;
+    padding: 14px ;
+    
+}
+
+/*Partie deplacement des sous titre*/
+.legende{
+    text-align:center;
+    margin-bottom:26px;
+}
+
+/*Partie videos*/
+
+.video{
+    text-align:center;
+   
+}
+
+/*Partie Technologies capteur, drone, température)*/
+
+
+
+.bloc-tech {
+    max-width: 800px;       
+    margin: 40px auto;      
+    padding: 0 20px;        
+}
+
+.conteneur-images {
+    display: flex;
+    justify-content: center;
+    gap: 550px;              
+}
+
+.conteneur-images figure {
+    margin: 0;              
+    width: 45%;             
+}
+
+.imageTech {
+    width: 464px;;            
+    height: 488px;         
+    object-fit: cover;      /
+    
+}
+
+/* Titre centré sous les images */
+.texte-titre {
+    text-align: center;
+    font-size: 1.2em;
+     padding: 20px 40px;
+
+}
+
+/* Paragraphe explicatif */
+.texte-description {
+    text-align: left;
+    line-height: 1.6;       
+}
+
+/* Section Nous contacter */
+.contact {
+    text-align: center;
+    margin: 50px 0;
+}
+
+
+
+
+/*PETITS ÉCRANS (téléphone)*/
+
+@media screen and (max-width: 750px) {
+
+    /* en tete */
+.entete1 {
+        flex-direction: column; 
+        gap: 15px;
+        padding: 15px;
+    }
+
+    /* logo */
+ .logo {
+        width: 70px;
+    }
+
+    /* navigation du haut */
+.navigations ul {
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+.bouton-nav {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    /* navigation du bas */
+.navigation {
+        gap: 10px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+
+.bouton-navi {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+
+    /* titres */
+.titre-accueil {
+        font-size: 25px;
+        margin: 15px;
+    }
+
+ .texte {
+        font-size: 22px;
+        margin: 20px;
+    }
+
+.titre-choix {
+        font-size: 22px;
+        margin: 20px 10px;
+    }
+
+    /* images accueil et site */
+ .imageaccueil {
+        width: 95%;
+        height: 220px;
+        margin: 10px auto;
+        display: block;
+        border-radius: 25px;
+    }
+.site {
+        width: 95%;
+        height: 220px;
+        margin: 10px auto;
+        display: block;
+        border-radius: 25px;
+    }
+    /* paragraphes */
+ p {
+        margin: 15px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+.paragraphe {
+        height: auto;
+        padding: 10px;
+    }
+
+    /* menu */
+.fond2 {
+        min-height: 100vh;
+    }
+
+ .image-menu {
+        justify-content: center;
+        gap: 20px;
+        padding: 10px;
+    }
+
+.carte {
+        width: 90%;
+        max-width: 270px;
+        height: 200px;
+        border-radius: 25px;
+    }
+
+    /* boutons retour et suivant */
+.zone {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+ 
+.zone-suivant {
+        padding: 15px;
+    }
+.zone-retour{
+        padding: 15px;
+    }
+
+
+    /* technologies */
+.bloc-tech {
+        width: 100%;
+        padding: 0 15px;
+        margin: 20px auto;
+    }
+
+.conteneur-images {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+ .conteneur-images figure {
+        width: 100%;
+    }
+
+ .imageTech {
+        width: 100%;
+        height: 250px;
+        object-fit: contain;
+    }
+
+.texte-titre {
+        font-size: 18px;
+        padding: 10px;
+    }
+
+.texte-description {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+/* videos */
+ 
+.video {
+        max-width: 100%;
+    }
+
+    /* contact */
+ .contact {
+        margin: 25px 10px;
+    }
+
+    /* pied de page */
+footer {
+        padding: 15px;
+    }
+
+.pieds {
+        font-size: 13px;
+    }
+
+}
