@@ -21,7 +21,7 @@ if(explication.classList.contains("information-visible")){
       explication.classList.remove("information-invisible");
     
 }else {
-     bouton.textContent="voir les explications";
+     bouton.textContent="Voir les explications";
       explication.classList.add("information-invisible");
 }
 
