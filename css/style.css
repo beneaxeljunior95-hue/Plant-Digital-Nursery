@@ -322,6 +322,36 @@ display:flex;
 
 
 
+/*partie DOM*/
+
+#boutonexplication{
+
+    display:block;
+    margin:20px auto;
+    padding:12px 25px;
+    background-color: #546145;
+    color:white;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+#boutonexplication:hover{
+     background-color: #2d6a4f;
+ }
+
+#explication{
+    display:none;
+    text-align:center;
+}
+
+#explication.information-visible {
+    display: block;
+}
+
+
+
 
 /*PETITS ÉCRANS (téléphone)*/
 
