@@ -1,6 +1,4 @@
-*{
-    margin:0;
-   padding:0;
+*{   
     box-sizing :border-box;
 }
 
@@ -356,12 +354,22 @@ display:flex;
 /*PETITS ÉCRANS (téléphone)*/
 
 @media screen and (max-width: 750px) {
+   
+    /* le body */
 
+html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        overflow-x: hidden;
+    }
+    
+    
     /* en tete */
 .entete1 {
         flex-direction: column; 
         gap: 15px;
-        padding: 15px;
+        padding: 15px;  
     }
 
     /* logo */
@@ -440,6 +448,7 @@ display:flex;
     /* menu */
 .fond2 {
         min-height: 100vh;
+    
     }
 
  .image-menu {
