@@ -17,7 +17,7 @@ bouton.addEventListener("click", function () {
     //changer le texte du bouton
 
     if (explication.classList.contains("information-visible")) {
-        bouton.textContent = "Masquer les explications"; 0
+        bouton.textContent = "Masquer les explications"; 
         explication.classList.remove("information-invisible");
 
     } else {
