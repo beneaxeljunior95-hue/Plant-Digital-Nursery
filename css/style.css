@@ -78,6 +78,13 @@ p {
 
 }
 
+.Texte{
+    font-family: 'Inter', arial, sans-serif;
+    margin-left: 49px;
+    line-height: 1.3;
+    font-size: 35px;
+    text-align:center;
+}
 
 .entete1 {
     background-color: #3F483D;
