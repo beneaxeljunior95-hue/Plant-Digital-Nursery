@@ -64,7 +64,7 @@ a {
 }
 
 .titre-accueil {
-    font-family: Inter, arial, 'sans-serif';
+    font-family: 'Inter', arial, sans-serif;
     margin-top: 18px;
     margin-bottom: 30px;
     text-align: center;
@@ -151,7 +151,7 @@ footer {
 }
 
 .texte {
-    font-family: Inter, arial, 'sans-serif';
+    font-family: 'Inter', arial, sans-serif;
     margin-top: 50px;
     margin-bottom: 50px;
     text-align: center;
@@ -237,7 +237,7 @@ footer {
 
 /*Partie choix et amenagement du site: le grand titre*/
 .titre-choix {
-    font-family: Inter, arial, 'sans-serif';
+    font-family: 'Inter', arial, sans-serif;
     text-align: center;
     margin-top: 30px;
     margin-bottom: 17px
